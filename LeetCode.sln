@@ -7,6 +7,8 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LeetCode热题100_01_两数
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LeetCode热题100_49_字母异位词分组", "LeetCode热题100_49_字母异位词分组\LeetCode热题100_49_字母异位词分组.vcxproj", "{A05A3A60-15A6-4E65-A897-40B94D92810A}"
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LeetCode热题100_128_最长连续序列", "LeetCode热题100_128_最长连续序列\LeetCode热题100_128_最长连续序列.vcxproj", "{4C4CF802-7710-4CD3-9A12-2D8C30546343}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
@@ -31,6 +33,14 @@ Global
 		{A05A3A60-15A6-4E65-A897-40B94D92810A}.Release|x64.Build.0 = Release|x64
 		{A05A3A60-15A6-4E65-A897-40B94D92810A}.Release|x86.ActiveCfg = Release|Win32
 		{A05A3A60-15A6-4E65-A897-40B94D92810A}.Release|x86.Build.0 = Release|Win32
+		{4C4CF802-7710-4CD3-9A12-2D8C30546343}.Debug|x64.ActiveCfg = Debug|x64
+		{4C4CF802-7710-4CD3-9A12-2D8C30546343}.Debug|x64.Build.0 = Debug|x64
+		{4C4CF802-7710-4CD3-9A12-2D8C30546343}.Debug|x86.ActiveCfg = Debug|Win32
+		{4C4CF802-7710-4CD3-9A12-2D8C30546343}.Debug|x86.Build.0 = Debug|Win32
+		{4C4CF802-7710-4CD3-9A12-2D8C30546343}.Release|x64.ActiveCfg = Release|x64
+		{4C4CF802-7710-4CD3-9A12-2D8C30546343}.Release|x64.Build.0 = Release|x64
+		{4C4CF802-7710-4CD3-9A12-2D8C30546343}.Release|x86.ActiveCfg = Release|Win32
+		{4C4CF802-7710-4CD3-9A12-2D8C30546343}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
